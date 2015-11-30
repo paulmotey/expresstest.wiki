@@ -279,6 +279,7 @@
                 </table>
            </td>
             <td>&nbsp;</td>
+<table>
             <td style="vertical-align:top;">
                 <table id="TABLE1" class="tableStyleAlternating" cellspacing="0">
                     <tr style="color: white; background-color: dimgray;">
