@@ -277,8 +277,6 @@
                         </td>
                     </tr>
                 </table>
-           </td>
-            <td>&nbsp;</td>
 <table>
             <td style="vertical-align:top;">
                 <table id="TABLE1" class="tableStyleAlternating" cellspacing="0">
@@ -555,9 +553,7 @@
                         </td>
                     </tr>
                 </table>
-            </td>
-            <td>&nbsp;</td>
-            <td style="vertical-align:top;">
+<table>            <td style="vertical-align:top;">
                 <table id="TABLE3" class="tableStyleAlternating" cellspacing="0">
                     <tr style="color: white; background-color: dimgray;">
                         <td style="width:120px;white-space:normal;">
