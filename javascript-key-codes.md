@@ -1,4 +1,7 @@
-                <table id="TABLE2" class="tableStyleAlternating" cellspacing="0">
+<table>
+        <tr>
+            <td style="vertical-align:top;">
+               <table id="TABLE2" class="tableStyleAlternating" cellspacing="0">
                     <tr style="color: white; background-color: dimgray;">
                         <td style="width:120px;white-space:normal;">
                             Key
